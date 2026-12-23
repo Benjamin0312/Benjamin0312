@@ -1,4 +1,4 @@
-<h1>Hi, I'm Benjy! <br/><a href="https://github.com/Benjamin0312">Computer Engineering Student at CPUT</a>, <a href="https://www.linkedin.com/in/Benjamin0312/"> </a></h1>
+<h1>Hi, I'm Benjy! <br/><a href="https://github.com/Benjamin0312">Computer Engineering Graduate from CPUT</a>, <a href="https://www.linkedin.com/in/Benjamin0312/"> </a></h1>
 
 <h2>👨‍💻 Software Development Projects and Activities:</h2>
 
