@@ -4,10 +4,11 @@
 
 - <b>Data Structures and Algorithms Practice (HackerRank and LeetCode)</b>
   - [Praciting DS & Algos in Java](https://github.com/Benjamin0312/HackerRank-Data-Structures-and-Algos-Practise.git)
-- <b>Java Payroll Managemnet System (Database Integrated)</b>
-  - [Project accessible here](https://github.com/Benjamin0312/Payroll_System)
+- <b>CV & Job Intelligence Platform </b>
+  - [Project accessible here](https://github.com/Benjamin0312/cv-intelligence-platform)
 - <b>Wealth Analytics Pipeline (Power BI Dashboard)</b>
   - [Project accessible here](https://github.com/Benjamin0312/wealth-analytics-pipeline)
+- and many more 
 
 <h2> 🤳 Connect with me:</h2>
 
